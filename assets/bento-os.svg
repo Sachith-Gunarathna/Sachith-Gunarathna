@@ -892,8 +892,8 @@
     <text x="958" y="1128" text-anchor="end" fill="#FF5E1A" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, Menlo, monospace" font-size="10" font-weight="600">+27%</text>
 
     <g transform="translate(772, 1136)">
-      <path d="M0.0,19.6 L12.4,18.3 L24.8,28.7 L37.2,30.0 L49.6,30.0 L62.0,30.0 L74.4,30.0 L86.8,4.0 L99.2,27.4 L111.6,23.5 L124.0,30.0 L136.4,30.0 L148.8,30.0 L161.2,23.5 L173.6,17.0 L186.0,30.0 L186.0,34.0 L0,34.0 Z" fill="url(#sparkFill)"/>
-      <path d="M0.0,19.6 L12.4,18.3 L24.8,28.7 L37.2,30.0 L49.6,30.0 L62.0,30.0 L74.4,30.0 L86.8,4.0 L99.2,27.4 L111.6,23.5 L124.0,30.0 L136.4,30.0 L148.8,30.0 L161.2,23.5 L173.6,17.0 L186.0,30.0" fill="none" stroke="#FF5E1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0.0,28.3 L12.4,12.7 L24.8,30.0 L37.2,30.0 L49.6,30.0 L62.0,30.0 L74.4,4.0 L86.8,21.3 L99.2,26.5 L111.6,21.3 L124.0,30.0 L136.4,30.0 L148.8,21.3 L161.2,12.7 L173.6,30.0 L186.0,30.0 L186.0,34.0 L0,34.0 Z" fill="url(#sparkFill)"/>
+      <path d="M0.0,28.3 L12.4,12.7 L24.8,30.0 L37.2,30.0 L49.6,30.0 L62.0,30.0 L74.4,4.0 L86.8,21.3 L99.2,26.5 L111.6,21.3 L124.0,30.0 L136.4,30.0 L148.8,21.3 L161.2,12.7 L173.6,30.0 L186.0,30.0" fill="none" stroke="#FF5E1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
   </g>
 </svg>
